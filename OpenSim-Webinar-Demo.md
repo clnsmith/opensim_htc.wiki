@@ -1,12 +1,12 @@
-The repository is broken into two sections: [windows_demo](windows_demo) and [osg_monte_carlo_demo](osg_monte_carlo_demo) . 
+The demo is broken into two sections: [windows_demo](windows_demo) and [osg_monte_carlo_demo](osg_monte_carlo_demo). The windows_demo shows how to run a nominal flexion-extension simulation using the OpenSim gui on a standard windows PC. The osg_monte_carlo_demo shows how to run a monte carlo analysis on the Open Science Grid.    
 
 # windows_demo 
 
-This example shows how to run a nominal passive flexion-extension simulation with the 6 DOF knee model using the windows OpenSim 3.3 GUI.
+This example shows how to run a nominal passive flexion-extension simulation with the 6 DOF knee model using the windows OpenSim 3.3 GUI. The files needed for the demo can be found [here]().
 
 ## Model
 
-<img align="center" src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/tka_model.jpg" width="200" >
+<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/tka_model.jpg" width="200" >
 
 The model is a three body (femur, tibia, patella) representation of a total knee replacement. It is a simplified version of the model used by [Smith et al, 2016](https://www.ncbi.nlm.nih.gov/pubmed/26769446). It contains a 6 DOF tibiofemoral joint with elastic foundation contact between the femoral component and the tibial insert. The patellofemoral joint kinematics are constrained as functions of the tibiofemoral flexion angle. The bone and component geometries are from the dataset released for the sixth competition of the [Grand Challenge to Predict In Vivo Knee Loads](https://simtk.org/projects/kneeloads)(although they have been remeshed to speed up contact calculations). 
 
