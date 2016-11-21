@@ -1,8 +1,8 @@
-The demo is broken into two sections: [windows_demo](windows_demo) and [osg_monte_carlo_demo](osg_monte_carlo_demo). The windows_demo shows how to run a nominal flexion-extension simulation using the OpenSim gui on a standard windows PC. The osg_monte_carlo_demo shows how to run a monte carlo analysis on the Open Science Grid.    
+The demo is broken into two sections: [windows_demo](windows_demo) and [osg_demo](osg_demo). The windows_demo shows how to run a nominal flexion-extension simulation using the OpenSim 3.3 GUI on a standard windows PC. The osg_demo shows how to run a monte carlo analysis using OpenSim on the Open Science Grid.    
 
 # windows_demo 
 
-This example shows how to run a nominal passive flexion-extension simulation with the 6 DOF knee model using the windows OpenSim 3.3 GUI. The files needed for the demo can be found [here]().
+This example shows how to run a nominal passive flexion-extension simulation with the 6 DOF knee model using the windows OpenSim 3.3 GUI. The files needed for the demo can be found [here](https://github.com/clnsmith/opensim_htc/tree/master/webinar_demo/windows_demo).
 
 ## Model
 
@@ -53,15 +53,26 @@ The demo simulation represents passive (no muscle contribution, driven by an ext
 7. Simulation results are written to the "results" folder. Use the GUI to playback the simulation and the Plot Tool to visualize simulated kinematics and contact forces. 
 
 
-# osg_monte_carlo
+# osg_demo
 
 This demo shows how to use the [OSG connect](https://osgconnect.net/) access portal to perform OpenSim simulations in parallel on the [Open Science Grid](https://www.opensciencegrid.org/). Specifically, the model and simulation described in the [windows_demo](windows_demo) are used to perform a monte carlo analysis in which ligament stiffness parameters are sampled from normal distributions. 
+
+The files for this demo are located [here](https://github.com/clnsmith/opensim_htc/tree/master/webinar_demo/osg_demo)
 
 ## Monte Carlo Overview
 
 ## Instructions
 
 ### 1. Generate Models
+
+The OpenSim MATLAB API is used to read in the nominal model file and generate 1000 model files in which the ligament stiffness parameters are sampled from normal distributions. You must have the OpenSim MATLAB scripting environment setup in order to complete this step ([instructions](http://simtk-confluence.stanford.edu:8080/display/OpenSim/Scripting+with+Matlab)). The distributions are parameterized as follows:
+
+| Ligament Distributions | |
+| --- | --- |
+| Mean | nominal model value |
+| Standard Deviation | 30% of the nominal model value |
+
+
 
 ### 2. Upload input files to OSG
 
