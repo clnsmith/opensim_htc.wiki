@@ -53,4 +53,21 @@ The demo simulation represents passive (no muscle contribution, driven by an ext
 7. Simulation results are written to the "results" folder. Use the GUI to playback the simulation and the Plot Tool to visualize simulated kinematics and contact forces. 
 
 
-# osg_monte_carlo:
+# osg_monte_carlo
+
+This demo shows how to use the [OSG connect](https://osgconnect.net/) access portal to perform OpenSim simulations in parallel on the [Open Science Grid](https://www.opensciencegrid.org/). Specifically, the model and simulation described in the [windows_demo](windows_demo) are used to perform a monte carlo analysis in which ligament stiffness parameters are sampled from normal distributions. 
+
+## Monte Carlo Overview
+
+## Instructions
+
+### Generate Models
+
+### Upload input files to OSG
+
+### Submit jobs
+
+### Download and Analyze results
+
+
+
