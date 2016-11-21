@@ -73,7 +73,13 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
 | Standard Deviation | 30% of the nominal model value |
 
 
-  1. Open `generate_models.m` in MATLAB
+  i. Run `opensim_htc/webinar_demo/osg_demo/model_generation/generate_models.m` in MATLAB
+        
+       This will read the nominal model located at:   `opensim_htc\webinar_demo\osg_demo\model_generation\nominal_model\tka_knee_6DOF_TF.osim`
+       
+       and generate 1000 model files in numbered folders at: `C:\github\opensim_htc\webinar_demo\osg_demo\osg_upload\input_data`
+
+ 
 
 ### 2. Upload input files to OSG
 
