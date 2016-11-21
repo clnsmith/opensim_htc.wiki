@@ -42,6 +42,7 @@ The demo simulation represents passive (no muscle contribution, driven by an ext
 5. Load settings file (Load... -> `forward_settings.xml` )
 
 6. Run simulation (Run)
+![Steps 5 & 6](https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/forward_tool_fig.JPG)
 
 7. Simulation results are written to the "results" folder. Use the GUI to playback the simulation and the Plot Tool to visualize simulated kinematics and contact forces. 
 
