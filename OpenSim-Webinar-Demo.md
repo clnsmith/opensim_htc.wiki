@@ -59,6 +59,8 @@ This demo shows how to use the [OSG connect](https://osgconnect.net/) access por
 
 The files for this demo are located [here](https://github.com/clnsmith/opensim_htc/tree/master/webinar_demo/osg_demo)
 
+To run jobs on the Open Science Grid, you will need to apply for an account on through [OSG connect](https://osgconnect.net/). 
+
 ## Monte Carlo Overview
 
 ## Instructions
@@ -73,7 +75,7 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
 | Standard Deviation | 30% of the nominal model value |
 
 
-  i. Run `opensim_htc/webinar_demo/osg_demo/model_generation/generate_models.m` in MATLAB
+  1. Run `opensim_htc/webinar_demo/osg_demo/model_generation/generate_models.m` in MATLAB
         
        This will read the nominal model located at:   `opensim_htc\webinar_demo\osg_demo\model_generation\nominal_model\tka_knee_6DOF_TF.osim`
        
@@ -82,6 +84,23 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
  
 
 ### 2. Upload input files to OSG
+
+  1. Download and install WinSCP [link](https://winscp.net/eng/download.php) 
+
+  2. Open WinSCP and setup login for OSG connect. Select `New Site`, enter the following info, then press `Save`.
+      
+| WinSCP Parameters | |
+| --- | --- |
+| Host name | login.osgconnect.net |
+| Port number | 22 |
+| User name | your osgconnect user name |
+| Password | your osgconnect password |
+
+
+  3. Press "Login" 
+
+
+       
 
 ### 3. Submit jobs
 
