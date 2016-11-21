@@ -6,7 +6,7 @@ This example shows how to run a nominal passive flexion-extension simulation wit
 
 ## Model
 
-<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/tka_model.jpg" width="200" >
+<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/tka_model.jpg" width="150" >
 
 The model is a three body (femur, tibia, patella) representation of a total knee replacement. It is a simplified version of the model used by [Smith et al, 2016](https://www.ncbi.nlm.nih.gov/pubmed/26769446). It contains a 6 DOF tibiofemoral joint with elastic foundation contact between the femoral component and the tibial insert. The patellofemoral joint kinematics are constrained as functions of the tibiofemoral flexion angle. The bone and component geometries are from the dataset released for the sixth competition of the [Grand Challenge to Predict In Vivo Knee Loads](https://simtk.org/projects/kneeloads)(although they have been remeshed to speed up contact calculations). 
 
@@ -61,13 +61,13 @@ This demo shows how to use the [OSG connect](https://osgconnect.net/) access por
 
 ## Instructions
 
-### Generate Models
+### 1. Generate Models
 
-### Upload input files to OSG
+### 2. Upload input files to OSG
 
-### Submit jobs
+### 3. Submit jobs
 
-### Download and Analyze results
+### 4. Download and Analyze results
 
 
 
