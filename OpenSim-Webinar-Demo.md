@@ -6,6 +6,8 @@ This example shows how to run a nominal passive flexion-extension simulation wit
 
 ## Model
 
+<img align="center" src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/tka_model.jpg" width="200" >
+
 The model is a three body (femur, tibia, patella) representation of a total knee replacement. It is a simplified version of the model used by [Smith et al, 2016](https://www.ncbi.nlm.nih.gov/pubmed/26769446). It contains a 6 DOF tibiofemoral joint with elastic foundation contact between the femoral component and the tibial insert. The patellofemoral joint kinematics are constrained as functions of the tibiofemoral flexion angle. The bone and component geometries are from the dataset released for the sixth competition of the [Grand Challenge to Predict In Vivo Knee Loads](https://simtk.org/projects/kneeloads)(although they have been remeshed to speed up contact calculations). 
 
 The ligaments in the model are represented using the [UWLigament Plugin](https://simtk.org/projects/uwsimulation). See Smith et al (2016) for details of their implementation. Ligament attachments were manually placed on the bone geometries based on anatomical descriptions in the literature. Ligament Stiffness and Reference Strain (ligament strain in the default model pose, a parameter to set slack length) were estimated based on the experimental literature and other multibody models. Note that the Stiffness and Reference Strain parameters are different in this model than Smith et al, 2016. The values used in this model appear to result in more numerically stable simulations using the default OpenSim integrator.    
@@ -27,6 +29,8 @@ Fregly, B.J., Besier, T.F., Lloyd, D.G., Delp, S.L., Banks, S.A., Pandy, M.G., a
 
 ## Simulation
 
+<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/tka_flex_60.gif" width="400">
+
 The demo simulation represents passive (no muscle contribution, driven by an external load (robot or surgeon's hands)) flexion-extension task. The simulation is performed using the OpenSim Forward Dynamics Tool. The tibiofemoral flexion angle is prescribed to 0* for 0.5s (settle period), then flexes to 60* over 1.5s and extends back to 0* over 1.5s. All 5 other tibiofemoral DOFs are unconstrained, and thus evolve naturally as a result of the ligament and contact forces. 
 
 ## Instructions
@@ -42,7 +46,9 @@ The demo simulation represents passive (no muscle contribution, driven by an ext
 5. Load settings file (Load... -> `forward_settings.xml` )
 
 6. Run simulation (Run)
-![Steps 5 & 6](https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/forward_tool_fig.JPG)
+
+<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/forward_tool_fig.JPG" width="400">
+
 
 7. Simulation results are written to the "results" folder. Use the GUI to playback the simulation and the Plot Tool to visualize simulated kinematics and contact forces. 
 
