@@ -1,5 +1,40 @@
-The repository is broken into two sections: windows_demo and osg_monte_carlo_demo. 
+The repository is broken into two sections: [windows_demo](windows_demo) and [osg_monte_carlo_demo](osg_monte_carlo_demo) . 
 
-1) windows: 
+# windows_demo 
 
-2) osg_monte_carlo:
+This example shows how to run a nominal passive flexion-extension simulation with the 6 DOF knee model using the windows OpenSim 3.3 GUI.
+
+## Model
+
+The model is a three body (femur, tibia, patella) representation of a total knee replacement. It is a simplified version of the model used by [Smith et al, 2016](https://www.ncbi.nlm.nih.gov/pubmed/26769446). It contains a 6 DOF tibiofemoral joint with elastic foundation contact between the femoral component and the tibial insert. The patellofemoral joint kinematics are constrained as functions of the tibiofemoral flexion angle. The bone and component geometries are from the dataset released for the sixth competition of the [Grand Challenge to Predict In Vivo Knee Loads](https://simtk.org/projects/kneeloads)(although they have been remeshed to speed up contact calculations). 
+
+The ligaments in the model are represented using the [UWLigament Plugin](https://simtk.org/projects/uwsimulation). See Smith et al (2016) for details of their implementation. Ligament attachments were manually placed on the bone geometries based on anatomical descriptions in the literature. Ligament Stiffness and Reference Strain (ligament strain in the default model pose, a parameter to set slack length) were estimated based on the experimental literature and other multibody models. Note that the Stiffness and Reference Strain parameters are different in this model than Smith et al, 2016. The values used in this model appear to result in more numerically stable simulations using the default OpenSim integrator.    
+
+Files include:
+* tka_knee_6DOF_TF.osim
+* femur_component_contact.obj
+* tibia_insert_contact.obj
+* UWLigamentPlugin.dll
+* UWLigamentPlugin.h
+
+If you use this model, please cite the following publications:
+
+Smith, C. R., Vignos, M. F., Lenhart, R. L., Kaiser, J., & Thelen, D. G. (2016). The Influence of Component Alignment and Ligament Properties on Tibiofemoral Contact Forces in Total Knee Replacement. _Journal of Biomechanical Engineering_, 138(2), 021017.
+
+Lin, Y.C., Walter, J.P., Banks, S.A., Pandy, M.G., and Fregly, B.J. (2010) Simultaneous prediction of muscle and contact forces in the knee during gait. _Journal of Biomechanics_ 43, 945-952.
+
+Fregly, B.J., Besier, T.F., Lloyd, D.G., Delp, S.L., Banks, S.A., Pandy, M.G., and D'Lima, D.D. (2012) Grand challenge competition to predict in vivo knee loads. _Journal of Orthopaedic Research_ 30, 503-513.
+
+## Simulation
+
+The demo simulation represents passive (no muscle contribution, driven by an external load (robot or surgeon's hands) flexion-extension task. The tibiofemoral flexion angle is prescribed to 0* for 0.5s (settle period), then flexes to 60* over 1.5s and extends back to 0* over 1.5s. All 5 other tibiofemoral DOFs are unconstrained, and thus evolve naturally as a result of the ligament and contact forces. 
+
+## Instructions
+
+1) Place the ligament plugin files (UWLigamentPlugin.dll and UWLigamentPlugin.h) in C:\OpenSim 3.3\plugins (this might be different depending on where OpenSim is installed [link](http://simtk-confluence.stanford.edu:8080/display/OpenSim/Using+Plugins)).The ligament plugin is for 64 bit OpenSim versions only, if you are using a 32 bit OpenSim, you will need to build the library yourself from the source. 
+
+2) Open the OpenSim GUI and load the plugin (Tools -> User Plugins -> UWLigamentPlugin.dll)
+
+3) Open the `tka_knee_6DOF_TF.osim` Model file (File -> Open Model...)  
+
+# osg_monte_carlo:
