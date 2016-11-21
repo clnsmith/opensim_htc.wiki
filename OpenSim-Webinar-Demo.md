@@ -73,6 +73,7 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
 | Standard Deviation | 30% of the nominal model value |
 
 
+  1. Open `generate_models.m` in MATLAB
 
 ### 2. Upload input files to OSG
 
