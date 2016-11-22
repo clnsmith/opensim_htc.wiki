@@ -112,14 +112,22 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
 
   1. Use an internet browser to go to [https://osgconnect.net/ssh-osg/](https://osgconnect.net/ssh-osg/), enter your OSG username and password. 
 
-    You are now using [SSH](https://en.wikipedia.org/wiki/Secure_Shell) to access the OSG connect submit node. There is software to do this outside a web browser, such as [Putty](http://www.putty.org/), if you prefer. You are now essentially working with the linux terminal on the submit node. If you are not familiar with linux, there are a lot of online resources to help. Look [here](https://www.digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal) for an overview of using the linux terminal and [here](http://www.tecmint.com/useful-linux-commands-for-newbies/) for common linux commands. 
+    You are now using [SSH](https://en.wikipedia.org/wiki/Secure_Shell) to access the OSG connect submit node. There is software to do this outside a web browser, such as [Putty](http://www.putty.org/), if you prefer. You are now essentially working with the linux terminal on the submit node. If you are not familiar with linux, there are a lot of online resources to help. Look [here](https://www.digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal) for an overview of using the linux terminal and [here](http://www.tecmint.com/useful-linux-commands-for-newbies/) for common linux commands.
+
 
   2. Type `cd osg_upload` then press ENTER
+    This changes your current directory to `osg_upload`.
 
   3. Type `python setup_condor_submit.py` then press ENTER
   
+    This uses the python scripting language (installed by default on the submit node) to execute the script `setup_condor_submit.py`. This auto-generates a submit file (for you.
+
   4. Type `condor_submit tka_passive_flex_submit.sub` then press ENTER 
-  
+  This submits the jobs described in the `tka_passive_flex_submit.sub` to the Open Science Grid. Now sit back, get a cup of coffee and let those jobs run.
+
+  5. Every once in a while check in on your jobs using `condor_q USERNAME`
+
+    <img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/condor_q_finish.jpg" width="400">
 
 ### 4. Download and Analyze results
 
