@@ -87,26 +87,39 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
 
   1. Download and install WinSCP [link](https://winscp.net/eng/download.php) 
 
-  2. Open WinSCP and setup login for OSG connect. Select `New Site`, enter the following info, then press `Save`.
-      
-| WinSCP Parameters | |
-| --- | --- |
-| Host name | login.osgconnect.net |
-| Port number | 22 |
-| User name | your osgconnect user name |
-| Password | your osgconnect password |
+  2. Open WinSCP and setup login for OSG connect. Select `New Site`, enter the following info, then press `Save`.  
+   
+    | WinSCP Parameters | |
+    | --- | --- | 
+    | Host name | login.osgconnect.net |
+    | Port number | 22 |
+    | User name | your osgconnect user name |
+    | Password | your osgconnect password |
 
 
   3. Press "Login" 
 
-<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/winscp_setup.jpg" width="450">
+    <img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/winscp_setup.jpg" width="600">
        
-  4. Browse to the `opensim_htc/webinar_demo/osg_demo` folder on your local side (Local -> Go To -> Open Directory or use the icon shown below)
+  4. Browse to the `opensim_htc/webinar_demo/osg_demo` folder on your local side  
+      (Local -> Go To -> Open Directory or use the icon shown below)
 
   5. Upload the `osg_upload` folder (right click on `osg_upload` -> Upload... -> Upload...)
 
-<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/winscp_upload.jpg" width="450">
+    <img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/winscp_upload.jpg" width="800">
+
 ### 3. Submit jobs
+
+  1. Use an internet browser to go to [https://osgconnect.net/ssh-osg/](https://osgconnect.net/ssh-osg/), enter your OSG username and password. 
+
+    You are now using [SSH](https://en.wikipedia.org/wiki/Secure_Shell) to access the OSG connect submit node. There is software to do this outside a web browser, such as [Putty](http://www.putty.org/), if you prefer. You are now essentially working with the linux terminal on the submit node. If you are not familiar with linux, there are a lot of online resources to help. Look [here](https://www.digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal) for an overview of using the linux terminal and [here](http://www.tecmint.com/useful-linux-commands-for-newbies/) for common linux commands. 
+
+  2. Type `cd osg_upload` then press ENTER
+
+  3. Type `python setup_condor_submit.py` then press ENTER
+  
+  4. Type `condor_submit tka_passive_flex_submit.sub` then press ENTER 
+  
 
 ### 4. Download and Analyze results
 
