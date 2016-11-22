@@ -99,9 +99,13 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
 
   3. Press "Login" 
 
-
+<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/winscp_setup.jpg" width="450">
        
+  4. Browse to the `opensim_htc/webinar_demo/osg_demo` folder on your local side (Local -> Go To -> Open Directory or use the icon shown below)
 
+  5. Upload the `osg_upload` folder (right click on `osg_upload` -> Upload... -> Upload...)
+
+<img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/winscp_upload.jpg" width="450">
 ### 3. Submit jobs
 
 ### 4. Download and Analyze results
