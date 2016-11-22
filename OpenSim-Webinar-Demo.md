@@ -118,9 +118,13 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
   2. Type `cd osg_upload` then press ENTER
     This changes your current directory to `osg_upload`.
 
-  3. Type `python setup_condor_submit.py` then press ENTER
+  3. Type `python setup_condor_submit.py` then press ENTER. 
   
-    This uses the python scripting language (installed by default on the submit node) to execute the script `setup_condor_submit.py`. This auto-generates a submit file (for you.
+    This uses the python scripting language (installed by default on the submit node) to execute the script `setup_condor_submit.py`. This auto-generates a submit file for you and a folder called `results` to contain the results of your jobs when they are finished.
+
+ To check that these file and folder have been created, Type `ls` then ENTER. 
+
+ You can edit the settings in the `setup_condor_submit.py` script to change the number of jobs to submit, the names of the input data and results folder etc. When you are running your own simulations, you will need to modify the submit files to fit your needs. See the following links to help get started: [OSG quick start](https://support.opensciencegrid.org/support/solutions/articles/5000633410-osg-connect-quickstart),[CHTC hello world](http://chtc.cs.wisc.edu/helloworld.shtml), [CHTC submit variations](http://chtc.cs.wisc.edu/submit_variations.shtml),
 
   4. Type `condor_submit tka_passive_flex_submit.sub` then press ENTER 
   This submits the jobs described in the `tka_passive_flex_submit.sub` to the Open Science Grid. Now sit back, get a cup of coffee and let those jobs run.
