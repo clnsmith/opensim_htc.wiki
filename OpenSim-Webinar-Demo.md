@@ -35,7 +35,9 @@ The demo simulation represents passive (no muscle contribution, driven by an ext
 
 ## Instructions
 
-1. Place the ligament plugin files (`UWLigamentPlugin.dll` and `UWLigamentPlugin.h`) in C:\OpenSim 3.3\plugins (this might be different depending on where OpenSim is installed [instructions](http://simtk-confluence.stanford.edu:8080/display/OpenSim/Using+Plugins)).The ligament plugin is for 64 bit OpenSim versions only, if you are using a 32 bit OpenSim, you will need to build the library yourself from the [source](https://simtk.org/projects/uwsimulation). 
+_The files needed for the demo can be found [here](https://github.com/clnsmith/opensim_htc/tree/master/webinar_demo/windows_demo)._
+
+1. Place the ligament plugin [files](https://github.com/clnsmith/opensim_htc/tree/master/webinar_demo/windows_demo/plugin) (`UWLigamentPlugin.dll` and `UWLigamentPlugin.h`) in C:\OpenSim 3.3\plugins (this might be different depending on where OpenSim is installed [instructions](http://simtk-confluence.stanford.edu:8080/display/OpenSim/Using+Plugins)).The ligament plugin is for 64 bit OpenSim versions only, if you are using a 32 bit OpenSim, you will need to build the library yourself from the [source](https://simtk.org/projects/uwsimulation). 
 
 2. Open the OpenSim GUI and load the plugin (Tools -> User Plugins -> UWLigamentPlugin.dll)
 
