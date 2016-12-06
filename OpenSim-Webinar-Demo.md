@@ -133,9 +133,14 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
 
   5. Every once in a while check in on your jobs using `condor_q USERNAME`
 
+    When all jobs are finished, the condor_q command will return the following:
+
     <img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/condor_q_finish.jpg" width="400">
 
 ### 4. Download and Analyze results
 
+  1. Use Winscp to download the results folder to your local computer.
 
+    <img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/winscp_download.jpg" width="600">
 
+  2. 
