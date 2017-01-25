@@ -61,7 +61,7 @@ This demo shows how to use the [OSG connect](https://osgconnect.net/) access por
 
 The files for this demo are located [here](https://github.com/clnsmith/opensim_htc/tree/master/webinar_demo/osg_demo)
 
-To run jobs on the Open Science Grid, you will need to apply for an account on through [OSG connect](https://osgconnect.net/). 
+To run jobs on the Open Science Grid, you will need to apply for an account through [OSG connect](https://osgconnect.net/). 
 
 ## Monte Carlo Overview
 
