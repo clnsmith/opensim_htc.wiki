@@ -143,4 +143,4 @@ The OpenSim MATLAB API is used to read in the nominal model file and generate 10
 
     <img src="https://github.com/clnsmith/opensim_htc/blob/master/documentation/wiki/figures/winscp_download.jpg" width="600">
 
-  2. 
+  2. Open and run `opensim_htc/webinar_demo/osg_demo/analysis/unpack_collect_plot_data.m` in MATLAB to unpack the simulation results, read them into MATLAB and Plot the kinematics.
