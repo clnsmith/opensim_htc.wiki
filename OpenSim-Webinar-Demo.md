@@ -1,4 +1,4 @@
-The demo is broken into two sections: [windows_demo](windows_demo) and [osg_demo](osg_demo). The windows_demo shows how to run a nominal flexion-extension simulation using the OpenSim 3.3 GUI on a standard windows PC. The osg_demo shows how to run a monte carlo analysis using OpenSim on the Open Science Grid.    
+The demo consists of two sections: [windows_demo](windows_demo) and [osg_demo](osg_demo). The windows_demo shows how to run a nominal flexion-extension simulation using the OpenSim 3.3 GUI on a standard windows PC. The osg_demo shows how to run a monte carlo analysis using OpenSim on the Open Science Grid.    
 
 # windows_demo 
 
